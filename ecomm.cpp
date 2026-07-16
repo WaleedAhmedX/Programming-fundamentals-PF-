@@ -440,6 +440,5 @@ void buyProduct() {
         double totalPrice = products[productIndex - 1].price * quantity; 
         orders[orderSize++] = { loggedInUsername, products[productIndex - 1], quantity, totalPrice, false, false }; 
         products[productIndex - 1].quantity -= quantity; 
-        cout << "Purchase successful! Thank you for shopping with us." << endl; 
-    } 
-}
+        cout << "Purchase successful! Thank you for shopping with us." << endl;
+    }
